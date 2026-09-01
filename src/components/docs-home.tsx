@@ -58,18 +58,18 @@ function ExploreArrowIcon() {
 
 const cards = [
   {
-    href: "https://training-docs.cerebras.ai",
-    title: "Training",
-    ctaLabel: "Explore training",
-    description:
-      "Effortlessly train and fine-tune large AI models with Cerebras PyTorch and ModelZoo, powered by the world's largest AI-optimized processor.",
-  },
-  {
     href: "https://inference-docs.cerebras.ai",
     title: "Inference",
     ctaLabel: "Explore inference",
     description:
       "Build LLM applications with the world's fastest inference solution using the Cerebras Inference SDK.",
+  },
+  {
+    href: "https://training-docs.cerebras.ai",
+    title: "Training",
+    ctaLabel: "Explore training",
+    description:
+      "Effortlessly train and fine-tune large AI models with Cerebras PyTorch and ModelZoo, powered by the world's largest AI-optimized processor.",
   },
   {
     href: "https://sdk.cerebras.ai",
